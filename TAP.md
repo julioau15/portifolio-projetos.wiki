@@ -79,8 +79,8 @@ O portfólio será hospedado online, permitindo acesso público.
 | Item | Valor |
 | --- | --- |
 | Desenvolvimento | R$ 784,00 |
-| Hospedagem | R$120,00 |
-| **Total** | R$904,00 |
+| Hospedagem | R$ 120,00 |
+| **Total** | R$ 904,00 |
 
 ## Critérios de Sucesso
 
