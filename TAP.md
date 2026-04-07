@@ -1,4 +1,27 @@
-# **Desenvolvimento de Portfólio Web Pessoal – Julio Augusto**
+# Termo de Abertura
+
+## Histórico de versão
+
+<table>
+  <thead>
+    <tr>
+      <th>Data</th>
+      <th>Autor(es)</th>
+      <th>Descrição</th>
+      <th>Versão</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>07/04/2026</td>
+      <td>Julio Augusto (<a target="blank" href="https://github.com/julioau15/">julioau15</a>)</td>
+      <td>Criação documento no github</td>
+      <td>
+      1.0  
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ## Objetivo do Projeto
 
